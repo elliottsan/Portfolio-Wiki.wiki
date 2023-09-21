@@ -14,4 +14,4 @@ First, start by eating a banana.
 
 ### Earn
 
-Welcome to the Portfolio-Wiki wiki!
+[Send me an email!](mailto:elliott.san01@gmail.com)
