@@ -1,0 +1,17 @@
+# Eat
+
+First, start by eating a banana.
+
+| Fruit | Description| Similar Fruits |
+--- | --- | ---
+| Apple | Round and crunchy, high in fiber. | Kiwi, pear |
+| Banana| Long and yellow, good for upset stomachs. | Wintermelon, grape|
+|Strawberry| Perfect for yogurt and pies. Let's see how long the table will go with more text. | Blueberries, Raspberries|
+
+## Pray
+
+### Write
+
+### Earn
+
+Welcome to the Portfolio-Wiki wiki!
