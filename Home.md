@@ -1,3 +1,9 @@
+# Table of Contents
+1. [Eat](Eat)
+2. [Pray](Pray)
+3. [Write](Write)
+4. [Earn](Earn)
+
 # Eat
 
 First, start by eating a banana.
