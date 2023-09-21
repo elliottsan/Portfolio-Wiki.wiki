@@ -14,4 +14,4 @@ First, start by eating a banana.
 
 ### Earn
 
-[Send me an email!](mailto:elliott.san01@gmail.com)
+[Send me an email!](mailto:elliott.san@gmail.com)
